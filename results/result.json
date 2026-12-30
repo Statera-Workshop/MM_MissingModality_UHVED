@@ -1,0 +1,17 @@
+{
+ "name": "mmb_u_hved",
+ "group": "MM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.825,
+ "chance": 0.6844,
+ "first10_loss": 0.57016,
+ "last10_loss": 0.23524,
+ "gpu_h": 0.007,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:29",
+ "notes": "U-HVED (Dorent et al. 2019) reduced: per-modality Gaussian encoders (128-d), product of experts with an N(0, 1) prior over the present modalities, sampled latent -> classification head + decoders reconstructing both modalities at 1/8 resolution; loss BCE + reconstruction + 1e-3 KL; 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.872, 0.829, 0.774], reference [0.895, 0.707, 0.451]; seed 777"
+}
